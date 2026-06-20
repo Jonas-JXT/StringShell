@@ -1,0 +1,3 @@
+C:/Users/thamj/Documents/Self Learning/Projects/string_shell/build/CMakeFiles/string_shell.dir
+C:/Users/thamj/Documents/Self Learning/Projects/string_shell/build/CMakeFiles/edit_cache.dir
+C:/Users/thamj/Documents/Self Learning/Projects/string_shell/build/CMakeFiles/rebuild_cache.dir
